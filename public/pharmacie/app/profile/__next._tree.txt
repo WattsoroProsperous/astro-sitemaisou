@@ -1,6 +1,8 @@
-:HL["/pharmacie/_next/static/chunks/2z0ww0zoz6w9m.css","style"]
+:HL["/pharmacie/_next/static/chunks/3yh-rb-ijpg0v.css","style"]
+:HL["/pharmacie/_next/static/media/PlusJakartaSans_Italic_Variable-s.p.3-yyxvowr_1u0.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/pharmacie/_next/static/media/PlusJakartaSans_Variable-s.p.0qnuojqj60ziw.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":"profile","h":100,"c":"$Q4"}]]
 2:[["children",{"s":"app","h":104,"c":"$Q3"}]]
 1:[["children",{"s":"(pharmacy)","h":104,"c":"$Q2"}]]
-0:{"b":"FAOEpFLD1jNSTQbjCmYVE","t":{"t":{"s":"","h":88,"c":"$Q1"}}}
+0:{"b":"U5KlXpKRQkcUtKiBZ8n6n","t":{"t":{"s":"","h":88,"c":"$Q1"}}}
