@@ -1,4 +1,4 @@
 :HL["/pharmacie/_next/static/chunks/3yh-rb-ijpg0v.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"U5KlXpKRQkcUtKiBZ8n6n","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Z12rWMW6rMvIJ_X8MvPQ_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
